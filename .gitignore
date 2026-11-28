@@ -1,0 +1,34 @@
+# ---- Gradle / compilação (gerado, não precisa ir para o histórico) ----
+.gradle/
+build/
+
+# ---- Pastas de teste do Forge (mundos, logs e configs do jogo de teste) ----
+run/
+run-data/
+
+# ---- Eclipse e outros editores (cada um gera os seus) ----
+.classpath
+.project
+.settings/
+bin/
+eclipse/
+.idea/
+*.iml
+.vscode/
+
+# ---- Logs e arquivos temporários ----
+*.log
+*.tmp
+__pycache__/
+
+# ---- Código antigo guardado só como backup local ----
+_old_example/
+
+# ---- SEGREDOS: nunca devem entrar no histórico ----
+# (a chave publishable/anon do Supabase é pública de propósito e pode ficar no código;
+#  já chaves secretas, service_role e senhas, NUNCA)
+.env
+.env.*
+*.pem
+*.key
+secrets/

@@ -1,0 +1,10 @@
+{
+  "menu_music": {
+    "sounds": [
+      {
+        "name": "loucoscraft_menu:menu_music",
+        "stream": true
+      }
+    ]
+  }
+}
